@@ -3,176 +3,116 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Portfolio</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: system-ui, -apple-system, sans-serif;
-    }
-
-    body {
-      background-color: #0f172a;
-      color: #f8fafc;
-      line-height: 1.6;
-    }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1.5rem 10%;
-      border-bottom: 1px solid #1e293b;
-    }
-
-    header a {
-      color: #cbd5e1;
-      text-decoration: none;
-      margin-left: 1.5rem;
-      font-size: 0.95rem;
-    }
-
-    header a:hover {
-      color: #38bdf8;
-    }
-
-    .hero {
-      padding: 6rem 10%;
-      max-width: 900px;
-    }
-
-    .hero h1 {
-      font-size: 3rem;
-      margin-bottom: 1rem;
-    }
-
-    .hero span {
-      color: #38bdf8;
-    }
-
-    .hero p {
-      color: #94a3b8;
-      font-size: 1.15rem;
-      margin-bottom: 2rem;
-    }
-
-    .btn {
-      display: inline-block;
-      background-color: #38bdf8;
-      color: #0f172a;
-      padding: 0.75rem 1.5rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .btn:hover {
-      background-color: #7dd3fc;
-    }
-
-    section {
-      padding: 4rem 10%;
-    }
-
-    h2 {
-      font-size: 1.8rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .card {
-      background-color: #1e293b;
-      padding: 1.5rem;
-      border-radius: 8px;
-      border: 1px solid #334155;
-    }
-
-    .card h3 {
-      margin-bottom: 0.5rem;
-    }
-    
-    .card p {
-      color: #94a3b8;
-      font-size: 0.95rem;
-      margin-bottom: 1rem;
-    }
-
-    .card a {
-      color: #38bdf8;
-      text-decoration: none;
-      font-size: 0.9rem;
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem 10%;
-      color: #64748b;
-      border-top: 1px solid #1e293b;
-      font-size: 0.9rem;
-    }
-
-  </style>
+  <title>Nancy | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-  <header>
-    <strong>Nancy</strong>
-    <nav>
+  <header class="navbar">
+    <a href="#home" class="logo">Nancy<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
       <a href="#about">About</a>
+      <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button id="menuToggle" class="menu-btn" aria-label="Toggle menu">☰</button>
+    </div>
   </header>
 
-  <div class="hero">
-    <h1>Hi, I'm <span>Nancy</span>.</h1>
-    <p>Engineering student, developer, and designer building clean web apps and hardware-software projects.</p>
-    <a href="#projects" class="btn">View My Work</a>
-  </div>
-
-  <section id="about">
-    <h2>About Me</h2>
-    <p style="color: #94a3b8; max-width: 700px;">
-      Write a short bio here—what you study, what you enjoy building, and the tools or languages you work with.
-    </p>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="projects-grid">
-      <div class="card">
-        <h3>Project One</h3>
-        <p>A brief description of what this project does and the tech stack you used.</p>
-        <a href="#">GitHub →</a>
+  <main>
+    <section id="home" class="hero container">
+      <p class="eyebrow">Hello, I'm Nancy</p>
+      <h1>Engineering, Code &amp; Design.</h1>
+      <p class="subtitle">
+        Electronics &amp; Telecommunication Engineering student building web applications,
+        robotics projects, and user-centered interfaces.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Get in Touch</a>
       </div>
-      <div class="card">
-        <h3>Project Two</h3>
-        <p>A brief description of what this project does and the tech stack you used.</p>
-        <a href="#">Live Demo →</a>
-      </div>
-      <div class="card">
-        <h3>Project Three</h3>
-        <p>A brief description of what this project does and the tech stack you used.</p>
-        <a href="#">Case Study →</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p style="color: #94a3b8; margin-bottom: 1rem;">Want to collaborate or chat? Reach out anytime.</p>
-    <a href="mailto:youremail@example.com" class="btn">Email Me</a>
-  </section>
+    <section id="about" class="section container">
+      <h2>About Me</h2>
+      <p>
+        I'm an engineering student in Pune passionate about bridging hardware, software,
+        and visual design. Outside of coursework, I compete in hackathons, lead campus
+        robotics initiatives, and design interfaces in Figma.
+      </p>
+    </section>
 
-  <footer>
-    © 2026 Your Name. All rights reserved.
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Development</h3>
+          <p>HTML, CSS, JavaScript, C++, Python, Git &amp; GitHub</p>
+        </div>
+        <div class="card">
+          <h3>Hardware &amp; AI</h3>
+          <p>Embedded Systems, Robotics, IoT, Generative AI Tools</p>
+        </div>
+        <div class="card">
+          <h3>Design</h3>
+          <p>Figma, UI/UX Prototyping, Typography, Visual Layouts</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <h2>Projects</h2>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="robotics">Robotics</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project-card" data-category="web">
+          <span class="tag">Web &amp; UX</span>
+          <h3>CityCompass</h3>
+          <p>Urban mobility coordination web app designed for smoother city transit planning.</p>
+          <a href="#" class="project-link">View on GitHub →</a>
+        </article>
+
+        <article class="card project-card" data-category="robotics">
+          <span class="tag">Robotics &amp; AI</span>
+          <h3>Autonomous Rover</h3>
+          <p>Sensor-driven navigation prototype built with embedded microcontrollers and Python.</p>
+          <a href="#" class="project-link">View Details →</a>
+        </article>
+
+        <article class="card project-card" data-category="design">
+          <span class="tag">Design</span>
+          <h3>Event Branding &amp; Merch</h3>
+          <p>Posters, typography systems, and merchandise layouts created in Figma.</p>
+          <a href="#" class="project-link">View Showcase →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="formStatus" class="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nancy. Built with HTML, CSS &amp; JavaScript.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
